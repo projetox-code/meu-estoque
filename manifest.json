@@ -1,0 +1,12 @@
+{
+  "name": "Meu Estoque Mobile",
+  "short_name": "Meu Estoque",
+  "description": "Controle de inventário e estoque",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f2f5f3",
+  "theme_color": "#126b50",
+  "icons": []
+}

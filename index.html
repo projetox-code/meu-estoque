@@ -7,31 +7,194 @@
 <meta name="theme-color" content="#126b50">
 <title>Meu Estoque Mobile</title>
 <link rel="manifest" href="manifest.json">
+
 <style>
-*{box-sizing:border-box}
-body{margin:0;background:#f2f5f3;color:#202b26;font-family:Arial,sans-serif}
-header{background:#126b50;color:white;padding:20px}
-header h2{margin:0}
-main{max-width:650px;margin:auto;padding:15px}
-.card{background:white;padding:16px;border-radius:14px;margin-bottom:14px;box-shadow:0 2px 8px #0001}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.stat{background:#e8f3ed;padding:14px;border-radius:10px}
-.stat strong{font-size:25px;display:block;margin-top:6px}
-input,select{width:100%;padding:12px;margin:6px 0;border:1px solid #ccc;border-radius:8px;font-size:15px}
-button{border:0;padding:12px;border-radius:9px;background:#126b50;color:white;font-weight:bold;cursor:pointer}
-button.secondary{background:#e5eee9;color:#174d39}
-button.red{background:#b93d3d}
-.actions{display:flex;gap:6px;flex-wrap:wrap}
-.actions button{flex:1}
-.tabs{display:flex;gap:5px;margin-bottom:12px}
-.tabs button{flex:1;padding:11px 4px;font-size:12px;background:#dce8e1;color:#174d39}
-.tabs button.active{background:#126b50;color:white}
-.product{border-bottom:1px solid #ddd;padding:12px 0}
-.product:last-child{border:0}
-.muted{color:#68756e;font-size:12px}
-.hidden{display:none!important}
-video{width:100%;border-radius:10px;background:#111}
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  background: #050505;
+  color: #eeeeee;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  background: #000000;
+  color: #ffffff;
+  padding: 20px;
+  border-bottom: 2px solid #16a36a;
+}
+
+header h2 {
+  margin: 0;
+}
+
+main {
+  max-width: 650px;
+  margin: auto;
+  padding: 15px;
+}
+
+.card {
+  background: #141414;
+  padding: 16px;
+  border-radius: 14px;
+  margin-bottom: 14px;
+  border: 1px solid #292929;
+  box-shadow: 0 3px 10px #00000080;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.stat {
+  background: #1b1b1b;
+  padding: 14px;
+  border-radius: 10px;
+  border: 1px solid #303030;
+}
+
+.stat strong {
+  font-size: 25px;
+  display: block;
+  margin-top: 6px;
+  color: #16a36a;
+}
+
+input, select {
+  width: 100%;
+  padding: 12px;
+  margin: 6px 0;
+  border: 1px solid #383838;
+  border-radius: 8px;
+  font-size: 15px;
+  background: #0c0c0c;
+  color: #ffffff;
+}
+
+input::placeholder {
+  color: #777777;
+}
+
+input:focus, select:focus {
+  outline: 2px solid #16a36a;
+  border-color: #16a36a;
+}
+
+button {
+  border: 0;
+  padding: 12px;
+  border-radius: 9px;
+  background: #08794c;
+  color: #ffffff;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #16a36a;
+}
+
+button.secondary {
+  background: #292929;
+  color: #ffffff;
+  border: 1px solid #404040;
+}
+
+button.secondary:hover {
+  background: #3a3a3a;
+}
+
+button.red {
+  background: #b52e2e;
+  color: #ffffff;
+}
+
+button.red:hover {
+  background: #d63b3b;
+}
+
+.actions {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.actions button {
+  flex: 1;
+}
+
+.tabs {
+  display: flex;
+  gap: 5px;
+  margin-bottom: 12px;
+}
+
+.tabs button {
+  flex: 1;
+  padding: 11px 4px;
+  font-size: 12px;
+  background: #202020;
+  color: #cccccc;
+  border: 1px solid #333333;
+}
+
+.tabs button.active {
+  background: #08794c;
+  color: #ffffff;
+  border-color: #16a36a;
+}
+
+.product {
+  border-bottom: 1px solid #303030;
+  padding: 12px 0;
+}
+
+.product:last-child {
+  border: 0;
+}
+
+.muted {
+  color: #999999;
+  font-size: 12px;
+}
+
+.hidden {
+  display: none !important;
+}
+
+video {
+  width: 100%;
+  border-radius: 10px;
+  background: #000000;
+}
+
+@media (max-width: 380px) {
+  .tabs {
+    gap: 3px;
+  }
+
+  .tabs button {
+    font-size: 10px;
+    padding: 10px 2px;
+  }
+
+  .actions button {
+    font-size: 11px;
+    padding: 10px 6px;
+  }
+}
 </style>
+
 </head>
 <body>
 <header>
